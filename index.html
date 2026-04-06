@@ -1,0 +1,624 @@
+<!doctype html>
+
+<html class="dark" lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Projet Immersio 3D | Visite Virtuelle Maroc | Excellence 3D</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              surface: "#131313",
+              primary: "#f2ca50",
+              "secondary-fixed-dim": "#c8c6c5",
+              "primary-container": "#d4af37",
+              "on-secondary-container": "#b6b5b4",
+              "on-tertiary": "#2f3131",
+              "on-primary-fixed": "#241a00",
+              "surface-container-low": "#1c1b1b",
+              "surface-bright": "#393939",
+              "tertiary-fixed": "#e2e2e2",
+              error: "#ffb4ab",
+              "on-primary-fixed-variant": "#574500",
+              "surface-dim": "#131313",
+              "error-container": "#93000a",
+              "on-surface": "#e5e2e1",
+              "surface-container-lowest": "#0e0e0e",
+              "on-error": "#690005",
+              "on-secondary-fixed-variant": "#474747",
+              "on-secondary-fixed": "#1b1c1c",
+              "secondary-fixed": "#e4e2e1",
+              tertiary: "#cecece",
+              "on-primary": "#3c2f00",
+              secondary: "#c8c6c5",
+              "on-tertiary-container": "#444546",
+              "primary-fixed": "#ffe088",
+              "surface-container-highest": "#353534",
+              "primary-fixed-dim": "#e9c349",
+              "on-primary-container": "#554300",
+              "surface-container": "#201f1f",
+              "on-secondary": "#303030",
+              "inverse-surface": "#e5e2e1",
+              "on-surface-variant": "#d0c5af",
+              "surface-variant": "#353534",
+              "secondary-container": "#474747",
+              "inverse-primary": "#735c00",
+              "tertiary-container": "#b2b3b3",
+              "outline-variant": "#4d4635",
+              "on-tertiary-fixed": "#1a1c1c",
+              "on-background": "#e5e2e1",
+              "surface-tint": "#e9c349",
+              "inverse-on-surface": "#313030",
+              outline: "#99907c",
+              "tertiary-fixed-dim": "#c6c6c6",
+              background: "#131313",
+              "surface-container-high": "#2a2a2a",
+              "on-error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#454747",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            fontFamily: {
+              headline: ["Manrope"],
+              body: ["Plus Jakarta Sans"],
+              label: ["Plus Jakarta Sans"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-color: #131313;
+        color: #e5e2e1;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .glass-panel {
+        background: rgba(53, 53, 52, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .glow-hover:hover {
+        box-shadow: 0 0 20px rgba(242, 202, 80, 0.2);
+      }
+      .editorial-shadow {
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      }
+      .video-overlay {
+        background: linear-gradient(
+          0deg,
+          rgba(19, 19, 19, 1) 0%,
+          rgba(19, 19, 19, 0.4) 50%,
+          rgba(19, 19, 19, 0.8) 100%
+        );
+      }
+    </style>
+  </head>
+  <body
+    class="bg-surface text-on-surface selection:bg-primary selection:text-on-primary"
+  >
+    <!-- TopNavBar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-[#131313]/90 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)]"
+    >
+      <div
+        class="max-w-7xl mx-auto px-8 py-6 flex justify-between items-center"
+      >
+        <div
+          class="text-xl font-bold tracking-tighter text-[#f2ca50] font-headline uppercase"
+          style=""
+        >
+          Immersio .
+        </div>
+        <div class="hidden md:flex items-center space-x-12">
+          <a
+            class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-[#f2ca50] border-b border-[#f2ca50]/50 pb-1"
+            href="index.html"
+            style=""
+            >Accueil</a
+          >
+          <a
+            class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-white/70 hover:text-[#f2ca50] transition-colors duration-300"
+            href="solutions.html"
+            style=""
+            >Solutions</a
+          >
+          <a
+            class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-white/70 hover:text-[#f2ca50] transition-colors duration-300"
+            href="secteurs.html"
+            style=""
+            >Secteurs</a
+          >
+          <a
+            class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-white/70 hover:text-[#f2ca50] transition-colors duration-300"
+            href="portfolio.html"
+            style=""
+            >Portfolio</a
+          >
+          <a
+            class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-white/70 hover:text-[#f2ca50] transition-colors duration-300"
+            href="blog.html"
+            style=""
+            >Blog</a
+          >
+          <a
+            class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-white/70 hover:text-[#f2ca50] transition-colors duration-300"
+            href="contact.html"
+            style=""
+            >Contact</a
+          >
+        </div>
+        <button
+          class="bg-[#f2ca50] text-[#241a00] px-6 py-2 text-xs font-bold uppercase tracking-widest rounded-lg scale-95 active:scale-100 transition-transform duration-200 hover:opacity-90"
+          style=""
+        >
+          Réserver une Démo
+        </button>
+      </div>
+    </nav>
+    <main>
+      <!-- Hero Section -->
+      <section class="relative min-h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+          <!-- Local Video Background -->
+          <video
+            autoplay
+            muted
+            loop
+            playsinline
+            class="w-full h-full object-cover opacity-40 scale-105"
+            src="hero-video.mp4"
+          >
+          </video>
+          <div class="absolute inset-0 video-overlay"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-8 w-full mt-20">
+          <div class="max-w-4xl">
+            <span
+              class="inline-block text-primary font-label text-xs tracking-[0.3em] uppercase mb-6 bg-primary/10 px-4 py-1 rounded-full border border-primary/20"
+              style=""
+              >Visite Virtuelle Maroc</span
+            >
+            <h1
+              class="text-5xl md:text-7xl lg:text-8xl font-headline font-extrabold tracking-tight leading-[1.1] mb-8"
+              style=""
+            >
+              L’immersion 3D au service de
+              <span class="text-primary italic" style=""
+                >votre excellence.</span
+              >
+            </h1>
+            <p
+              class="text-on-surface-variant max-w-xl mb-12 leading-relaxed text-lg font-body"
+              style=""
+            >
+              Transformez la manière dont vos clients perçoivent vos espaces.
+              Solutions 3D premium pour Riads, Hôtels et Immobilier de luxe au
+              Maroc.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6">
+              <a
+                class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-5 font-bold uppercase tracking-widest text-sm rounded-lg glow-hover transition-all flex items-center justify-center gap-3 group"
+                href="#content"
+                style=""
+              >
+                Explorer nos démos
+                <span
+                  class="material-symbols-outlined group-hover:translate-y-1 transition-transform"
+                  style=""
+                  >arrow_downward</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Solutions Section -->
+      <section class="py-32 bg-surface-container-low px-8" id="content">
+        <div class="max-w-7xl mx-auto">
+          <div class="flex flex-col lg:flex-row gap-16 items-center">
+            <div class="lg:w-1/2 space-y-12">
+              <div>
+                <span
+                  class="text-primary font-label text-xs tracking-[0.3em] uppercase mb-4 block"
+                  style=""
+                  >Innovation Spatiale</span
+                >
+                <h2
+                  class="text-4xl md:text-5xl font-headline font-bold mb-6"
+                  style=""
+                >
+                  Des solutions immersives sans compromis
+                </h2>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="space-y-2">
+                  <h4
+                    class="font-headline font-bold text-primary text-sm uppercase tracking-wider"
+                    style=""
+                  >
+                    Live Call
+                  </h4>
+                  <p class="text-sm text-on-surface-variant" style="">
+                    Visites guidées à distance en temps réel.
+                  </p>
+                </div>
+                <div class="space-y-2">
+                  <h4
+                    class="font-headline font-bold text-primary text-sm uppercase tracking-wider"
+                    style=""
+                  >
+                    Google Maps
+                  </h4>
+                  <p class="text-sm text-on-surface-variant" style="">
+                    Intégration Street View pour votre visibilité.
+                  </p>
+                </div>
+                <div class="space-y-2">
+                  <h4
+                    class="font-headline font-bold text-primary text-sm uppercase tracking-wider"
+                    style=""
+                  >
+                    Home Staging
+                  </h4>
+                  <p class="text-sm text-on-surface-variant" style="">
+                    Aménagements virtuels photoréalistes.
+                  </p>
+                </div>
+                <div class="space-y-2">
+                  <h4
+                    class="font-headline font-bold text-primary text-sm uppercase tracking-wider"
+                    style=""
+                  >
+                    Hotspots
+                  </h4>
+                  <p class="text-sm text-on-surface-variant" style="">
+                    Points d'information interactifs intégrés.
+                  </p>
+                </div>
+                <div class="space-y-2">
+                  <h4
+                    class="font-headline font-bold text-primary text-sm uppercase tracking-wider"
+                    style=""
+                  >
+                    IA Integration
+                  </h4>
+                  <p class="text-sm text-on-surface-variant" style="">
+                    Analyse de données et automatisation intelligente.
+                  </p>
+                </div>
+                <div class="space-y-2">
+                  <h4
+                    class="font-headline font-bold text-primary text-sm uppercase tracking-wider"
+                    style=""
+                  >
+                    Marque Blanche
+                  </h4>
+                  <p class="text-sm text-on-surface-variant" style="">
+                    Personnalisation complète à votre image.
+                  </p>
+                </div>
+              </div>
+              <a
+                class="inline-flex items-center gap-4 text-primary font-label uppercase tracking-widest text-xs font-bold border-b border-primary/30 pb-2 hover:border-primary transition-all"
+                href="solutions.html"
+                style=""
+              >
+                Découvrir la solution
+                <span class="material-symbols-outlined text-sm" style=""
+                  >arrow_forward</span
+                >
+              </a>
+            </div>
+            <div class="lg:w-1/2 w-full">
+              <div
+                class="aspect-video rounded-xl overflow-hidden editorial-shadow bg-surface-container relative group"
+              >
+                <iframe
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  class="w-full h-full"
+                  frameborder="0"
+                  src="https://www.youtube-nocookie.com/embed/Z29OCP9F7gw?autoplay=0&mute=1&loop=1&playlist=Z29OCP9F7gw"
+                  title="YouTube video player"
+                >
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Secteurs Section -->
+      <section class="py-32 bg-surface px-8">
+        <div class="max-w-7xl mx-auto">
+          <div
+            class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8"
+          >
+            <div class="max-w-2xl">
+              <h2
+                class="text-4xl md:text-5xl font-headline font-bold mb-6"
+                style=""
+              >
+                Expertise sectorielle &amp; Numérisation Immobilière
+              </h2>
+              <p class="text-on-surface-variant leading-relaxed" style="">
+                Nous adaptons nos technologies de pointe aux besoins spécifiques
+                des acteurs majeurs de l'économie marocaine.
+              </p>
+            </div>
+            <a
+            class="text-primary font-label uppercase tracking-widest text-xs font-bold border-b border-primary/30 pb-2 hover:border-primary transition-all"
+            href="secteurs.html"
+            style=""
+            >Voir tous les secteurs</a
+          >
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 h-auto md:h-[800px]"
+          >
+            <!-- Immobilier (Large Feature) -->
+            <div
+              class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-xl bg-surface-container"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2s] opacity-70"
+                alt="Immobilier de luxe"
+                src="images/030442_486297615862427.jpg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"
+              ></div>
+              <div class="absolute bottom-10 left-10">
+                <h4 class="text-3xl font-headline font-bold text-white mb-2">
+                  Immobilier
+                </h4>
+                <p
+                  class="text-primary font-label text-xs uppercase tracking-widest"
+                >
+                  Promotion de luxe &amp; Ventes
+                </p>
+              </div>
+            </div>
+            <!-- Hôtellerie -->
+            <div
+              class="md:col-span-2 relative group overflow-hidden rounded-xl bg-surface-container"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2s] opacity-70"
+                data-alt="Luxury boutique hotel pool area with modern loungers and palm trees reflecting in turquoise water"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo944bQF7JJEZXNY-bOVn2ZsewWbvJQlB7eq0t8s8xC-NpiKxMNxv85qaq1LY8540m4IOdF5hcpc1XMproRhhb15ebwc8EXmZfxs6E4qqAPSNyEB3dyVwaoTmtXBK3nRv39vovzMXYAI-hPhq-bcFuSjSEEzz2WjayhacwxF8bR6vN9FjRCxGizEaxwDVKcVB5vZZF6a0q3z7QeFq5ifoeEDFBg4QENDth0KhJvesn4jazQeVlTi-0Nlg2qDbNrx6_RUAIqtGTGtE"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"
+              ></div>
+              <div class="absolute bottom-8 left-8">
+                <h4 class="text-2xl font-headline font-bold text-white mb-1">
+                  Hôtellerie
+                </h4>
+                <p
+                  class="text-primary font-label text-xs uppercase tracking-widest"
+                >
+                  3D Riad Meknès &amp; Palaces
+                </p>
+              </div>
+            </div>
+            <!-- BTP (Premium Aesthetic) -->
+            <div
+              class="relative group overflow-hidden rounded-xl bg-surface-container"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2s] opacity-70"
+                data-alt="Modern minimalist villa facade with large glass windows and desert landscaping"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM8mU2jcemA4XcCVDy-7iMWw1VxZj57jlTqQAPf8qnuPT0bi_eg-2-lHJuxiGm-RG53QiXz8MrJiT8LY4vaxXFJuyP2kZbMqLg7ErF-BIPWDf4k92HI1WG2K80KPF0pY1N9-Qad3bkI-k49o-PLrQxLYbfYFXHr_-754w-j3HPOLZcKmhvifbVX9iNcMvvpMSmltlAcuP3NnmvSZVvgyqoOTzwdgDKOgsvDYvddjPg9IijmT-S5EVI2jyNmF467m_Tr4Rw1PfyhFw"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"
+              ></div>
+              <div class="absolute bottom-6 left-6">
+                <h4 class="text-xl font-headline font-bold text-white mb-1">
+                  BTP
+                </h4>
+                <p
+                  class="text-primary font-label text-xs uppercase tracking-widest"
+                >
+                  Suivi de chantier &amp; BIM
+                </p>
+              </div>
+            </div>
+            <!-- Placeholder for 4th spot to complete the grid logic of reference screen -->
+            <div
+              class="relative group overflow-hidden rounded-xl bg-surface-container"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2s] opacity-70"
+                data-alt="High-end luxury gym interior with sleek equipment and ambient strip lighting"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGoBiGFndH_I6wiXV16bgEuUUjQBBOEvQoOhf1v44fbDuVzHWpUSHTH2I-lljxqVydupzXA8OxjR-08n67udG5ALR5bHQcC9BbSGOmZec8qeZnExr6BAG7ELxGiY11WcSL3ZXh_HPQjgc_EiqM6VHBdUh0FwlCv7iAZ7XgYEREvCy7XHlUFvDUtK4yDqZ0Tg1NPmg1FkVSoWKWqTsyV9bSsj8j4L5cYgR2OmvlPtL9-3vwiGOjWI1hrkj6X4fi8hADIc0TX3tPJoU"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"
+              ></div>
+              <div class="absolute bottom-6 left-6">
+                <h4 class="text-xl font-headline font-bold text-white mb-1">
+                  Bien-être
+                </h4>
+                <p
+                  class="text-primary font-label text-xs uppercase tracking-widest"
+                >
+                  Espaces Wellness
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Final CTA Section -->
+      <section class="py-32 px-8 overflow-hidden relative">
+        <div
+          class="absolute inset-0 bg-surface-container-low -skew-y-3 origin-left translate-y-12"
+        ></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center py-20">
+          <h2
+            class="text-5xl md:text-7xl font-headline font-extrabold mb-10 leading-tight"
+            style=""
+          >
+            Transformez votre
+            <span class="text-primary italic" style="">présence</span>
+            aujourd'hui
+          </h2>
+          <p
+            class="text-on-surface-variant mb-12 text-xl max-w-2xl mx-auto font-body"
+            style=""
+          >
+            Soyez à l'avant-garde du web spatial. Laissez-nous curater votre
+            héritage numérique avec précision et art.
+          </p>
+          <div class="flex flex-col sm:flex-row justify-center gap-6">
+            <button
+              class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-12 py-6 font-bold uppercase tracking-widest text-sm rounded-lg hover:shadow-[0_0_40px_rgba(242,202,80,0.3)] transition-all"
+              style=""
+            >
+              Réserver une Démos
+            </button>
+            <a
+              class="border border-outline-variant text-on-surface px-12 py-6 font-bold uppercase tracking-widest text-sm rounded-lg hover:bg-white/5 transition-all flex items-center justify-center gap-2"
+              href="https://www.youtube.com/watch?v=Z29OCP9F7gw"
+              style=""
+              target="_blank"
+            >
+              <span class="material-symbols-outlined" style=""
+                >play_circle</span
+              >
+              Voir le Showreel
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#131313] w-full border-t border-[#4d4635]/15">
+      <div
+        class="max-w-7xl mx-auto px-12 py-20 flex flex-col md:flex-row justify-between items-start gap-8"
+      >
+        <div class="space-y-6">
+          <div
+            class="text-lg font-bold text-[#f2ca50] font-headline uppercase tracking-tighter"
+            style=""
+          >
+            Immersio .
+          </div>
+          <p
+            class="text-white/50 font-plus-jakarta text-sm leading-relaxed max-w-xs"
+            style=""
+          >
+            Leader de la transformation digitale au Maroc par des solutions
+            spatiales 3D sur mesure et des visualisations haut de gamme.
+          </p>
+        </div>
+        <div class="flex flex-col md:flex-row gap-16">
+          <div class="space-y-4">
+            <h5
+              class="text-xs font-bold uppercase tracking-widest text-[#f2ca50]"
+              style=""
+            >
+              Navigation
+            </h5>
+            <ul class="space-y-2">
+              <li class="" style="">
+                <a
+                  class="text-white/50 text-sm hover:text-[#f2ca50] transition-all"
+                  href="index.html"
+                  style=""
+                  >Accueil</a
+                >
+              </li>
+              <li class="" style="">
+                <a
+                  class="text-white/50 text-sm hover:text-[#f2ca50] transition-all"
+                  href="solutions.html"
+                  style=""
+                  >Solutions</a
+                >
+              </li>
+              <li class="" style="">
+                <a
+                  class="text-white/50 text-sm hover:text-[#f2ca50] transition-all"
+                  href="secteurs.html"
+                  style=""
+                  >Secteurs</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="space-y-4">
+            <h5
+              class="text-xs font-bold uppercase tracking-widest text-[#f2ca50]"
+              style=""
+            >
+              Connect
+            </h5>
+            <ul class="space-y-2">
+              <li class="" style="">
+                <a
+                  class="text-white/50 text-sm hover:text-[#f2ca50] transition-all ease-in-out duration-300"
+                  href="#"
+                  style=""
+                  >Instagram</a
+                >
+              </li>
+              <li class="" style="">
+                <a
+                  class="text-white/50 text-sm hover:text-[#f2ca50] transition-all ease-in-out duration-300"
+                  href="#"
+                  style=""
+                  >LinkedIn</a
+                >
+              </li>
+              <li class="" style="">
+                <a
+                  class="text-white/50 text-sm hover:text-[#f2ca50] transition-all ease-in-out duration-300"
+                  href="#"
+                  style=""
+                  >Contactez-nous</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="space-y-6 md:text-right">
+          <div class="text-sm font-semibold text-white/70" style="">
+            Meknès · Fès · Maroc
+          </div>
+          <div class="text-[#f2ca50] font-bold text-lg" style="">
+            contact@immersio3d.ma
+          </div>
+          <div class="pt-8 text-xs text-white/30 font-plus-jakarta" style="">
+            © 2024 Projet Immersio 3D. Tous droits réservés.
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact | Immersio . Excellence 3D</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#131313",
+                    "primary": "#f2ca50",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "primary-container": "#d4af37",
+                    "on-secondary-container": "#b6b5b4",
+                    "on-tertiary": "#2f3131",
+                    "on-primary-fixed": "#241a00",
+                    "surface-container-low": "#1c1b1b",
+                    "surface-bright": "#393939",
+                    "tertiary-fixed": "#e2e2e2",
+                    "error": "#ffb4ab",
+                    "on-primary-fixed-variant": "#574500",
+                    "surface-dim": "#131313",
+                    "error-container": "#93000a",
+                    "on-surface": "#e5e2e1",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-error": "#690005",
+                    "on-secondary-fixed-variant": "#474747",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "secondary-fixed": "#e4e2e1",
+                    "tertiary": "#cecece",
+                    "on-primary": "#3c2f00",
+                    "secondary": "#c8c6c5",
+                    "on-tertiary-container": "#444546",
+                    "primary-fixed": "#ffe088",
+                    "surface-container-highest": "#353534",
+                    "primary-fixed-dim": "#e9c349",
+                    "on-primary-container": "#554300",
+                    "surface-container": "#201f1f",
+                    "on-secondary": "#303030",
+                    "inverse-surface": "#e5e2e1",
+                    "on-surface-variant": "#d0c5af",
+                    "surface-variant": "#353534",
+                    "secondary-container": "#474747",
+                    "inverse-primary": "#735c00",
+                    "tertiary-container": "#b2b3b3",
+                    "outline-variant": "#4d4635",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-background": "#e5e2e1",
+                    "surface-tint": "#e9c349",
+                    "inverse-on-surface": "#313030",
+                    "outline": "#99907c",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "background": "#131313",
+                    "surface-container-high": "#2a2a2a",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#454747"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #131313; color: #e5e2e1; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { background: rgba(53, 53, 52, 0.6); backdrop-filter: blur(20px); }
+        .glow-hover:hover { box-shadow: 0 0 20px rgba(242, 202, 80, 0.2); }
+        .editorial-shadow { box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); }
+        body {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l2.5 12.5L45 15l-12.5 2.5L30 30l-2.5-12.5L15 15l12.5-2.5z' fill='%23f2ca50' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar (Identique à Accueil SCREEN_14) -->
+<nav class="fixed top-0 w-full z-50 bg-[#131313]/90 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+<div class="max-w-7xl mx-auto px-8 py-6 flex justify-between items-center">
+<div class="text-xl font-bold tracking-tighter text-[#f2ca50] font-headline uppercase">Immersio .</div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-white/70 hover:text-[#f2ca50] transition-colors duration-300" href="index.html">Accueil</a>
+<a class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-white/70 hover:text-[#f2ca50] transition-colors duration-300" href="solutions.html">Solutions</a>
+<a class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-white/70 hover:text-[#f2ca50] transition-colors duration-300" href="secteurs.html">Secteurs</a>
+<a class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-white/70 hover:text-[#f2ca50] transition-colors duration-300" href="portfolio.html">Portfolio</a>
+<a class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-white/70 hover:text-[#f2ca50] transition-colors duration-300" href="blog.html">Blog</a>
+<!-- Lien Actif -->
+<a class="font-manrope uppercase tracking-[0.1em] text-xs font-bold text-[#f2ca50] border-b border-[#f2ca50]/50 pb-1" href="contact.html">Contact</a>
+</div>
+<button class="bg-[#f2ca50] text-[#241a00] px-6 py-2 text-xs font-bold uppercase tracking-widest rounded-lg scale-95 active:scale-100 transition-transform duration-200 hover:opacity-90">
+            Réserver une Démo
+        </button>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-8 pt-32">
+<!-- Hero Section -->
+<section class="mt-20 mb-32">
+<div class="max-w-4xl">
+<span class="inline-block text-primary font-label text-xs tracking-[0.3em] uppercase mb-6 bg-primary/10 px-4 py-1 rounded-full border border-primary/20">Conciergerie Digitale</span>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tight leading-[1.1] mb-8">
+                Donnons vie à <span class="text-primary italic">vos espaces.</span>
+</h1>
+<p class="text-on-surface-variant max-w-xl leading-relaxed text-lg font-body">
+                Une question technique ou un projet d'envergure ? Nous sommes là pour concevoir votre futur environnement digital.
+            </p>
+</div>
+</section>
+<!-- Layout Split 60/40 -->
+<section class="grid grid-cols-1 lg:grid-cols-10 gap-24 mb-40 items-start">
+<!-- Left Side (60%) -->
+<div class="lg:col-span-6 space-y-16">
+<div>
+<span class="text-primary font-label text-xs tracking-[0.3em] uppercase mb-12 block">Canaux Privilégiés</span>
+<div class="space-y-12">
+<!-- WhatsApp Highlight -->
+<div class="group cursor-pointer">
+<div class="flex items-start gap-6">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0 transition-all duration-300 group-hover:bg-primary group-hover:text-on-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="chat">chat</span>
+</div>
+<div>
+<h4 class="text-xl font-headline font-bold mb-2 flex items-center gap-3">
+                                    WhatsApp (Direct)
+                                    <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+</h4>
+<p class="text-on-surface-variant font-light mb-4">Réponse instantanée pour vos urgences et demandes de devis.</p>
+<a class="text-primary font-bold border-b border-primary/30 pb-1 hover:border-primary transition-all text-sm uppercase tracking-widest" href="#">+212 (0) 6 00 00 00 00</a>
+</div>
+</div>
+</div>
+<!-- Email -->
+<div class="group cursor-pointer">
+<div class="flex items-start gap-6">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary shrink-0 transition-all duration-300 group-hover:bg-primary group-hover:text-on-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="mail">mail</span>
+</div>
+<div>
+<h4 class="text-xl font-headline font-bold mb-2">Email</h4>
+<p class="text-on-surface-variant font-light mb-4">Pour les dossiers complexes et les appels d'offres.</p>
+<a class="text-on-surface font-medium border-b border-white/10 pb-1 hover:border-primary transition-all text-sm uppercase tracking-widest" href="#">contact@immersio3d.ma</a>
+</div>
+</div>
+</div>
+<!-- Localisation -->
+<div class="group">
+<div class="flex items-start gap-6">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-2xl" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h4 class="text-xl font-headline font-bold mb-2">Localisation</h4>
+<p class="text-on-surface-variant font-light leading-relaxed max-w-sm">
+                                    Basé à Meknès — Intervention dans tout le Royaume (Marrakech, Fès, Casablanca, Tanger).
+                                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Expertise Territoriale Stylisée -->
+<div class="bg-surface-container-low p-12 rounded-xl border border-outline-variant/10 relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="text-primary font-headline font-bold text-sm uppercase tracking-widest mb-6">Expertise Territoriale</h4>
+<div class="flex flex-wrap gap-4 text-xs font-bold uppercase tracking-widest text-on-surface-variant">
+<span class="bg-surface/60 px-4 py-2 border border-outline-variant/10">Meknès</span>
+<span class="bg-surface/60 px-4 py-2 border border-outline-variant/10">Fès</span>
+<span class="bg-surface/60 px-4 py-2 border border-outline-variant/10">Marrakech</span>
+<span class="bg-surface/60 px-4 py-2 border border-outline-variant/10">Rabat</span>
+<span class="bg-surface/60 px-4 py-2 border border-outline-variant/10">Casablanca</span>
+</div>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-5">
+<span class="material-symbols-outlined text-[10rem]" data-icon="explore">explore</span>
+</div>
+</div>
+</div>
+<!-- Right Side (40%): Minimalist Form -->
+<div class="lg:col-span-4 bg-surface-container-low p-10 md:p-14 rounded-xl border border-outline-variant/5 editorial-shadow">
+<form class="space-y-8">
+<div class="space-y-6">
+<div class="group">
+<label class="block text-xs uppercase tracking-widest text-primary mb-3 font-bold">Nom Complet</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 focus:ring-0 focus:border-primary transition-all text-on-surface placeholder:text-surface-container-highest font-light" placeholder="Ex. Jean Dupont" type="text"/>
+</div>
+<div class="group">
+<label class="block text-xs uppercase tracking-widest text-primary mb-3 font-bold">Établissement (Riad/Hôtel)</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 focus:ring-0 focus:border-primary transition-all text-on-surface placeholder:text-surface-container-highest font-light" placeholder="Nom de votre établissement" type="text"/>
+</div>
+<div class="group">
+<label class="block text-xs uppercase tracking-widest text-primary mb-3 font-bold">Ville</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 focus:ring-0 focus:border-primary transition-all text-on-surface placeholder:text-surface-container-highest font-light" placeholder="Ex. Marrakech" type="text"/>
+</div>
+<div class="group">
+<label class="block text-xs uppercase tracking-widest text-primary mb-3 font-bold">Type de projet</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 focus:ring-0 focus:border-primary transition-all text-on-surface font-light">
+<option class="bg-surface text-on-surface">Visite Virtuelle 3D</option>
+<option class="bg-surface text-on-surface">Jumeau Numérique</option>
+<option class="bg-surface text-on-surface">Promotion Immobilière</option>
+<option class="bg-surface text-on-surface">Patrimoine &amp; Culture</option>
+</select>
+</div>
+<div class="group pt-4">
+<label class="block text-xs uppercase tracking-widest text-primary mb-3 font-bold">Message (Optionnel)</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 focus:ring-0 focus:border-primary transition-all text-on-surface placeholder:text-surface-container-highest font-light resize-none" placeholder="Décrivez brièvement votre besoin" rows="3"></textarea>
+</div>
+</div>
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary py-5 rounded-lg font-headline font-extrabold uppercase tracking-widest shadow-lg shadow-primary/10 hover:shadow-primary/20 transition-all duration-300 glow-hover">
+                    Initier le contact
+                </button>
+<p class="text-center text-xs text-on-surface-variant font-light italic">
+                    Discrétion et professionnalisme garantis. Réponse sous 24h.
+                </p>
+</form>
+</div>
+</section>
+</main>
+<!-- Floating WhatsApp Action -->
+<a class="fixed bottom-10 right-10 z-[60] bg-primary text-on-primary p-5 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all group overflow-hidden" href="#">
+<div class="relative z-10 flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl" data-icon="chat_bubble" data-weight="fill">chat_bubble</span>
+<span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 whitespace-nowrap font-headline font-bold text-sm uppercase tracking-wider">WhatsApp Direct</span>
+</div>
+<div class="absolute inset-0 bg-white/10 translate-y-full group-hover:translate-y-0 transition-transform"></div>
+</a>
+<!-- Footer (Identique à Accueil SCREEN_14) -->
+<footer class="bg-[#131313] w-full border-t border-[#4d4635]/15">
+<div class="max-w-7xl mx-auto px-12 py-20 flex flex-col md:flex-row justify-between items-start gap-8">
+<div class="space-y-6">
+<div class="text-lg font-bold text-[#f2ca50] font-headline uppercase tracking-tighter">Immersio .</div>
+<p class="text-white/50 font-body text-sm leading-relaxed max-w-xs">
+                Leader de la transformation digitale au Maroc par des solutions spatiales 3D sur mesure et des visualisations haut de gamme.
+            </p>
+</div>
+<div class="flex flex-col md:flex-row gap-16">
+<div class="space-y-4">
+<h5 class="text-xs font-bold uppercase tracking-widest text-[#f2ca50]">Navigation</h5>
+<ul class="space-y-2">
+<li><a class="text-white/50 text-sm hover:text-[#f2ca50] transition-all" href="index.html">Accueil</a></li>
+<li><a class="text-white/50 text-sm hover:text-[#f2ca50] transition-all" href="solutions.html">Solutions</a></li>
+<li><a class="text-white/50 text-sm hover:text-[#f2ca50] transition-all" href="secteurs.html">Secteurs</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="text-xs font-bold uppercase tracking-widest text-[#f2ca50]">Connect</h5>
+<ul class="space-y-2">
+<li><a class="text-white/50 text-sm hover:text-[#f2ca50] transition-all ease-in-out duration-300" href="#">Instagram</a></li>
+<li><a class="text-white/50 text-sm hover:text-[#f2ca50] transition-all ease-in-out duration-300" href="#">LinkedIn</a></li>
+<li><a class="text-white/50 text-sm hover:text-[#f2ca50] transition-all ease-in-out duration-300" href="#">Contactez-nous</a></li>
+</ul>
+</div>
+</div>
+<div class="space-y-6 md:text-right">
+<div class="text-sm font-semibold text-white/70">Meknès · Fès · Maroc</div>
+<div class="text-[#f2ca50] font-bold text-lg">contact@immersio3d.ma</div>
+<div class="pt-8 text-xs text-white/30 font-body">
+                © 2024 Projet Immersio 3D. Tous droits réservés.
+            </div>
+</div>
+</div>
+</footer>
+</body></html>
